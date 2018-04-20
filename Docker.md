@@ -4,10 +4,10 @@ yum -y install docker
 # start docker service
 service start docker
 
-#show images 
+# show images 
 docker images
 
-#show container
+# show container of run 
 docker ps
 
 # docker start container
