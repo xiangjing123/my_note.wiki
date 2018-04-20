@@ -10,18 +10,19 @@ docker images
 #show container
 docker ps
 
-#docker start container
+# docker start container
 docker run [-d] imageName [COMMAND]
 
-#docker stop container
+# docker stop container
 docker stop container_name|containerId
 
-#dowload  docker image
+# dowload  docker image
 docker pull imageName
-#commit docker
+
+# commit docker
 docker commit -a -m container_name|containerId imageName
 
-#create dokcer
+# create dokcer
 docker build
 
 
