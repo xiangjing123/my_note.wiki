@@ -12,7 +12,7 @@ docker pull tcbenkhard/centos6-jdk7
    service sshd restart
 ### passwd root 
 ### exit
-## docker ps -l 获取containerId or containerName
+## docker ps -l get containerId or containerName
 ## docker commit -a "xiangjing" -m "ssh images" containerName xiangjing/centos6-jdk7:ssh
 ## docker images
 
